@@ -8,7 +8,9 @@ This system enables administrators to **manage candidates, voters, and election 
 ## 👨‍💻 Author
 
 Saikat Das Roky
+
 Reg. No: 2018-15-18
+
 Department of CSE, RMSTU
 
 ---
