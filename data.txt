@@ -1,0 +1,52 @@
+saikat 1234
+31
+Assaduzzaman 3 0 4 1
+Hasu_Dewan 7 0 4 2
+Shihabul_Kabir 2 0 4 3
+Noor_Sayed 6 1 6 1
+Wasi_Rahman 6 1 5 2
+Chaiti_Ghosh 1 2 6 1
+Moon_Jahan 11 2 5 2
+Najmul_Hasan 3 3 4 1
+Bahauddin_Moyukh 9 3 4 2
+Shabaz_Bin 5 4 5 1
+Sakib_Khan 7 4 5 2
+Champa_Sen 6 5 5 1
+Muntaha_Akter 6 5 5 2
+Md_Aynul 3 6 7 1
+Md_Toha 9 6 8 2
+Mahir_Faisal 4 7 4 1
+Md_Moin 8 7 6 2
+Sufal_Chakma 4 9 6 1
+Md_Opu 7 9 8 2
+Sakib_Rahman 2 8 6 1
+Sagor_Mohazan 9 8 5 2
+Lina 0 10 4 1
+Mina 3 10 4 2
+Punam 1 11 5 1
+Ajit 3 11 5 2
+Gobinda 0 12 6 1
+Arpi 2 12 6 2
+Trina 1 13 7 1
+Raju 2 13 7 2
+Parky 1 14 8 1
+Turjo 2 14 8 2
+18
+RMSTU01 5FQTVesDpmFj 1 4
+RMSTU02 gi7ijaDC7QEX 1 5
+RMSTU03 JzbT2579oVb3 1 6
+RMSTU04 3mp1XBlYfgDV 1 7
+RMSTU05 dgBBzLSi2vyJ 1 7
+RMSTU06 WFmz5zpbHEQO 1 8
+RMSTU07 ZskcG8oLRXib 1 7
+RMSTU08 j0xz8t42lSlj 1 8
+RMSTU09 qyXjgNFai6fe 1 4
+RMSTU10 A7mrpNwI4eMu 0 5
+RMSTU11 3gNfv1qgJRnz 0 6
+RMSTU12 CHiWosYlaemrhman 0 6
+RMSTU13 jo9zmOpCV2h6ÀQóv 0 4
+RMSTU14 xLOmbUiQGGgP 1 5
+RMSTU15 Q30kKz01WpDn 1 6
+RMSTU16 xfuL4wanJgiu 0 7
+RMSTU17 RMWnnQsO5FEI 0 8
+RMSTU18 A4lri0bekjrj 1 5
